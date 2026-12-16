@@ -1,0 +1,22 @@
+{
+  "name": "api-express-movies",
+  "version": "1.0.0",
+  "description": "API Express (JSON) branchée sur une API Strapi 5 de films et d'acteurs",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch --env-file=.env server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexandre74739/api-express-movies.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Alexandre74739/api-express-movies/issues"
+  },
+  "homepage": "https://github.com/Alexandre74739/api-express-movies#readme",
+  "private": true
+}
