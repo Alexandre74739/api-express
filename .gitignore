@@ -1,0 +1,6 @@
+# Dépendances : régénérées par `npm install`
+node_modules/
+
+# Variables d'environnement (contient le jeton Strapi) : ne jamais commiter
+# Le modèle à copier est .env.example
+.env
