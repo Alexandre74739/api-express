@@ -178,3 +178,29 @@ GET {{apiUrl}}/api/actors
 
 ### Vérification - tous les films avec leurs acteurs
 GET {{apiUrl}}/api/movies
+
+### ===== Tests params / query / body =====
+
+### Query - GET films avec paramètres après le ? (voir req.query dans la console)
+GET {{apiUrl}}/api/movies?director=Nolan&sort=releaseDate
+
+### Query - GET acteurs avec paramètres après le ?
+GET {{apiUrl}}/api/actors?name=Leonardo&limit=5
+
+### Body - POST acteur (voir req.body dans la console)
+POST {{apiUrl}}/api/actors
+Content-Type: application/json
+
+{ "name": "Cillian Murphy", "birthDate": "1976-05-25" }
+
+### Body - POST film
+POST {{apiUrl}}/api/movies
+Content-Type: application/json
+
+{ "title": "Oppenheimer", "director": "Christopher Nolan", "releaseDate": "2023-07-19" }
+
+### Params + query + body - PUT film (la réponse renvoie les trois)
+PUT {{apiUrl}}/api/movies/42?lang=fr&sort=title
+Content-Type: application/json
+
+{ "title": "Nouveau titre", "director": "Christopher Nolan" }

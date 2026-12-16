@@ -37,6 +37,13 @@ app.post("/api/movies", (req, res) => {
   console.log('body', req.body);
 });
 
+app.put("/api/movies/:id", (req, res) => {
+  console.log('params', req.params);
+  console.log('query', req.query);
+  console.log('body', req.body);
+  res.json({ params: req.params, query: req.query, body: req.body });
+});
+
 app.listen(PORT, () => {
   console.log(`API prête sur http://localhost:${PORT}`);
 });
