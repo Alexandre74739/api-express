@@ -10,8 +10,22 @@ const movies = [
   { id: 2, title: "Parasite", director: "Bong Joon-ho", releaseDate: "2019-05-30" },
 ];
 
+const actors = [
+  { id: 1, name: "Leonardo DiCaprio", birthDate: "1974-11-11" },
+  { id: 2, name: "Song Kang-ho", birthDate: "1967-01-17" },
+];
+
 app.get("/", (req, res) => {
   res.json({ message: "Bienvenue sur l'API movies" });
+});
+
+app.get("/api/actors", (req, res) => {
+  console.log('query', req.query);
+  res.json(actors);
+});
+
+app.post("/api/actors", (req, res) => {
+  console.log('body', req.body);
 });
 
 app.get("/api/movies", (req, res) => {
